@@ -1,0 +1,34 @@
+------------- SET -------------
+Es una colección de elementos únicos, no permite duplicados y 
+sirve para guardar datos sin repetirlos. No mantiene un orden 
+específico, pero puedes usar TreeSet para que estén ordenados 
+automáticamente. 
+
+------------- MAP -------------
+Guarda información en pares clave–valor, donde cada clave es 
+única. Permite buscar datos rápido usando la clave, como un 
+diccionario o usuarios con sus contraseñas.
+
+------------- TREE -------------
+Es como un Set o Map, pero mantiene los elementos ordenados 
+automáticamente. Ideal cuando necesitas acceder a los datos 
+en orden natural, como números o nombres alfabéticos.
+
+------------- GRAPH -------------
+Representa nodos y sus conexiones (aristas). Permite modelar 
+redes, rutas o relaciones entre elementos, y puede ser dirigido 
+o no dirigido.
+
+------------- PRIORITY QUEVE -------------
+Es una cola donde los elementos salen según su prioridad, no en 
+orden de llegada. Se usa para tareas, colas de impresión o algoritmos 
+donde algunos elementos deben atenderse antes que otros.
+
+------------- HASH TABLE -------------
+Guarda pares clave–valor y es sincronizada, lo que la hace segura cuando 
+varios procesos acceden a la vez. Útil para aplicaciones multiusuario.
+
+------------- CURRENT HASMAP -------------
+Es una versión más eficiente de Hashtable/HashMap que permite acceso 
+concurrente sin bloquear toda la tabla. Ideal para servidores o aplicaciones 
+donde muchos hilos trabajan al mismo tiempo.

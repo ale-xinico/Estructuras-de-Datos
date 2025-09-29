@@ -1,0 +1,28 @@
+--------- ARRAYS ---------
+Son una colección de elementos del mismo tipo (int, String, etc.) almacenados en 
+posiciones consecutivas de memoria. Su tamaño es fijo, lo que significa que no 
+se puede cambiar una vez creado. Son rápidos para acceder por índice, pero menos 
+flexibles si quieres agregar o quitar elementos. 
+
+--------- MATRICES ---------
+Es un arreglo dentro de otro arreglo, útil para representar tablas o datos en 
+filas y columnas (como una hoja de Excel). Su tamaño también es fijo.
+
+--------- LINKED LIST (LISTA ENLAZADA) ---------
+Es una lista dinámica donde cada elemento (nodo) sabe quién es el siguiente. 
+Permite agregar y quitar elementos fácilmente sin preocuparte por el tamaño.
+Puede usarse como lista, pila o cola.
+
+--------- STACK (PILA) ---------
+Es una estructura donde el último elemento en entrar es el primero en salir
+(como una pila de platos). Se maneja con push() (agregar), pop() (quitar) y 
+peek() (ver el último sin quitarlo).
+
+--------- DEQUE (COLA) ---------
+Es como una fila en la vida real: el primero en llegar es el primero en salir. 
+Se maneja con add() o offer() (para agregar), y poll() o remove() (para quitar).
+
+--------- QUEVE (COLA DOBLE) ---------
+Es una cola doblemente terminada, lo que significa que puedes insertar y eliminar 
+tanto por el frente como por el final. Se puede usar como pila o como cola, lo que 
+la hace muy versátil.
